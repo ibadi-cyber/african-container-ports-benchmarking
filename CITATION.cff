@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite this research package when using the data processing or analysis code."
+type: dataset
+title: "Longitudinal screening of connectivity and operational performance in African container ports: Research package"
+authors:
+  - family-names: Badi
+    given-names: Ibrahim
+  - family-names: Bouraima
+    given-names: Mouhamed Bayane
+version: "1.0.0"
+date-released: 2026-11-28
+repository-code: "https://github.com/ibadi-cyber/african-container-ports-benchmarking"
+url: "https://github.com/ibadi-cyber/african-container-ports-benchmarking"
